@@ -155,7 +155,7 @@ A IA é parte central do meu fluxo de trabalho — tanto como tecnologia aplicad
 </p>
 
 <p align="center">
-  <sub>Última atualização dos stats: 28/12/2026 às 16:04 UTC</sub>
+  <sub>Última atualização dos stats: 29/12/2026 às 14:49 UTC</sub>
 </p>
 
 <p align="center">
